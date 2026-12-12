@@ -1,0 +1,22 @@
+.custom-navbar {
+  background-color: #7582c2; 
+}
+.custom-footer {
+  background-color: #a3ade3; 
+}
+.custom-search-btn {
+    background-color: #a3ade3;
+    color: #172236;
+    border: 1px solid #7582c2;
+    border-radius: 8px;
+    padding: 8px 18px;
+    font-weight: 600;
+}
+.custom-search-btn:hover {
+    background-color: #535976;
+    color: white;
+}
+.custom-search-btn:active {
+    background-color: #8991b6;
+    color: white;
+}
